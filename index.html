@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elvin | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      line-height: 1.6;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 22px 8%;
+      background: #172338;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+    }
+
+    .hero span {
+      color: #60a5fa;
+    }
+
+    .hero p {
+      color: #b8c5d8;
+      margin: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+
+    section {
+      padding: 60px 8%;
+      text-align: center;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #1e2c43;
+      padding: 25px;
+      border-radius: 12px;
+    }
+
+    .card p {
+      color: #b8c5d8;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h2>elvin.</h2>
+    <div>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h1>Hi, I'm <span>Elvin.</span></h1>
+    <p>Creative mind. Future developer.</p>
+    <p>Welcome to my personal portfolio!</p>
+    <a href="#projects" class="btn">Explore My Work</a>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm Elvin. I enjoy creativity, technology
+      and learning new things.
+      This website is where I showcase my projects
+      and my journey.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+      <div class="card">
+        <h3>Project 01</h3>
+        <p>My first website project.</p>
+      </div>
+
+      <div class="card">
+        <h3>Project 02</h3>
+        <p>My creative design projects.</p>
+      </div>
+
+      <div class="card">
+        <h3>Project 03</h3>
+        <p>More projects coming soon!</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Elvin. All rights reserved.
+  </footer>
+
+</body>
+</html>
